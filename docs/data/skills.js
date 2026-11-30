@@ -153,7 +153,7 @@ const SKILLS = [
     name: "GoVisit Toolkit",
     category: "curated",
     tags: ["travel", "destinations", "places", "research", "agent-skills"],
-    description: "22 portable Agent Skills for finding and interpreting public GoVisit destinations and places. The source repository documents installation for Claude Code, Codex, GitHub Copilot, and Cursor.",
+    description: "26 portable Agent Skills in GoVisit Toolkit v0.2.4 for finding and interpreting public GoVisit destinations and places. The source repository documents installation for Claude Code, Codex, GitHub Copilot, and Cursor.",
     repo: "https://github.com/inhotel-io/govisit-toolkit",
     stars: null,
     harnesses: ["claude-code", "codex", "cursor", "any"],
